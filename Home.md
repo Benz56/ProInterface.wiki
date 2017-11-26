@@ -8,8 +8,8 @@ Furthermore, this Wiki contains a guide on how to setup the different standard p
 &nbsp;
 
 ## Configuration:
-* [Maps Configuration](https://github.com/Benz56/ProInterface/wiki/MapConfiguration)
-* [Items Configuration](https://github.com/Benz56/ProInterface/wiki/ItemConfiguration)
+* [Maps Configuration](https://github.com/Benz56/ProInterface/wiki/Maps-Configuration)
+* [Items Configuration](https://github.com/Benz56/ProInterface/wiki/Items-Configuration)
 
 ## Commands and Permissions
 * [Commands & Permissions](https://github.com/Benz56/ProInterface/wiki/Commands)
