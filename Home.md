@@ -10,6 +10,10 @@ Furthermore, this Wiki contains a guide on how to setup the different standard p
 ## Configuration:
 * [Maps Configuration](https://github.com/Benz56/ProInterface/wiki/Maps-Configuration)
 * [Items Configuration](https://github.com/Benz56/ProInterface/wiki/Items-Configuration)
+* [Controls Configuration](https://github.com/Benz56/ProInterface/wiki/Controls-Configuration)
 
-## Commands and Permissions
+## Commands and Permissions:
 * [Commands & Permissions](https://github.com/Benz56/ProInterface/wiki/Commands)
+
+## How Multiplayer Works:
+* [Multiplayer](https://github.com/Benz56/ProInterface/wiki/Multiplayer)
