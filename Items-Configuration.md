@@ -89,7 +89,7 @@ PlacerholderAPI is supported in messages if you have the plugin.
   * Type: String
   * Example: `message: &aHi %player_name%!`<br><br>
 
-* **messages:**
+* **messages:**  
 Send multiple messages. Supports the same stuff as `message:`
   * Type: List
   * Example: `messages:`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- '&aHi there,'.move`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- '&e%player_name%!'`<br><br>
