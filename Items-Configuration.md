@@ -3,6 +3,8 @@ All maps consist of items. Those items are 100% customizable and can have many d
 In the map items are not checked by its name, lore, amount, attributes etc. They are merely checked by their position in the map. Therefore, items can be visually 100% identical (in different paths) and still behave differently based on their individual attributes.  
 <br>
 
+**Remark:** This section covers **a lot** and can seem overwhelming. Check out some of the pre-configured items while you are reading this and play around with some of the settings. _Learn by doing_ 👍<br><br>
+
 **Important:** _If you get a YAML error when you use `/pi reload` do **NOT** press yes when notepad++ asks if you want to reload. This will reset the whole configuration and you will lose everything! Press no, take a backup, fix the error, and try again._
 <br><br>
 
