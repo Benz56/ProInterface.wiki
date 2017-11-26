@@ -37,3 +37,7 @@ Picking coordinates for the spawn attribute, item teleport attribute, and the /s
 X = Count from 0,0 to the column containing the location.  
 Y = Count from X,0 to the row containing the location.  
 _Start from 0 when counting._
+
+<br>
+
+_If anything is still unclear send me a message on Spigot or on discord: __Benz56#4684___
