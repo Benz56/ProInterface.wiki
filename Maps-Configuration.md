@@ -1,10 +1,10 @@
-The inventory arrays of **ProInterface** are called maps. A map can be any rectangular/square size you want e.g. `50 x 50`, `20 x 80`, `43 x 377`. The only requirement for a map is that every row is the same length. The plugin comes with 4 pre-configured example maps for you to explore and get an idea of how the configuration works. Creating your own maps is really easy. This page explains the different attributes a map can have, how to set them up properly, and provide a few useful tips for creating them.  
+The inventory arrays of **ProInterface** are called maps. A map can be any rectangular/square size you want e.g. `50 x 50`, `20 x 80`, `43 x 377`. The only requirement for a map is that every row is the same length. The plugin comes with 4 pre-configured example maps for you to explore and get an idea of how the configuration works. Creating your own maps is really easy. This page explains the different attributes a map can have, how to set them up properly and provide a few useful tips for creating them.  
 
 _Remark: The config must contain a map which path is Maps.Main and contains at least _title_, _spawn_, and _map_._  
 <br>
 
 **Important:**  
-If you use color codes in a string, configure an `item:` with a `:` or numbers, or use modifiers in your commands you have to use single quotes: `'&eYour string'`. _If you get a YAML error when you use `/pi reload` do **NOT** press yes when notepad++ asks if you want to reload. This will reset the whole configuration and you will lose everything! Press no, take a backup, fix the error, and try again._
+If you use color codes in your title you have to use single quotes: `'&eYour title'`. _If you get a YAML error when you use `/pi reload` do **NOT** press yes when notepad++ asks if you want to reload. This will reset the whole configuration and you will lose everything! Press no, take a backup, fix the error, and try again._ (This error can also be caused by an incorrectly configured map.)
 <br><br>
 
 ### Attributes:
