@@ -38,7 +38,7 @@ Below is the list of settings that affect the initialization of the actual attri
 <br>
 
 ## Attributes:  
-Attributes can be set in any order for an item. They are sorted internally and executed in the right order. The order of execution is shown in the next section.  
+Attributes can be set in any order for an item. They are sorted internally and executed in the right order. They are executed in the same order as shown here. The next section visually shows the order of execution and how they work together.
 
 * **permission:**  
 Set a permission the player has to have to be able to execute the rest of the attributes. If the player does not have the permission the players move will be denied.
@@ -96,6 +96,13 @@ Send multiple messages. Supports the same stuff as `message:`
   * Type: List
   * Example: `messages:`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- '&aHi there,'.move`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- '&e%player_name%!'`<br><br>
 
+* **toggle:**  
+Use this to toggle a setting. Currently, you can toggle:  
+  1:&nbsp;&nbsp; Sound: `s` or `sound`  
+  2:&nbsp;&nbsp; Players: `p` or `players`<br>
+  * Type: String
+  * Example: `toggle: players`<br><br>
+
 * **teleport:**  
 This is a very awesome attribute. It allows you to move to different locations on the same map or even other maps! That being said, the teleport option has to be used carefully. You can't teleport to non-existing maps, though you can teleport to locations not accessible by "walking" there. You can also teleport outside the array; this does not break anything but places you in the void where you can't move.  
 When teleporting you can use both coordinates and spawn if set for the map.
@@ -109,7 +116,7 @@ Teleporting ontop of an item containing attributes does NOT activate them. You c
 Commands are another awesome attribute that can be heavily customized. Execute commands as console or player, queue commands or close the window. Commands support %player_name% regardless, though commands also support placeholders from PlacerholderAPI if enabled.
   * Type: List
   * Example:
-`commands:`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- 'q: true, c: true /give %player_name% diamond 1'`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- 'p: true /craft'`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- '/eco give %player_name% 1000'`  
+`commands:`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- 'q: true, c: true /give %player_name% diamond 1'`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- 'p: true /craft'`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`- '/eco give %player_name% 1000'`<br><br>
 The example above uses what i call command modifiers. Modifiers can be used in any order as long as they are comma seperated and a `/` is used before the command. There are three differet modifiers:
   * `q:` or `queue:` - Queues a command until the inventory is manually closed. Default: false
   * `c:` or `close:` - Closes the inventory _before_ executing the command. Default: false
@@ -130,7 +137,7 @@ This sums up the currently available attributes. Please check out the flowchart 
 
 ## Order of attribute execution:  
 Below is a visual representation of how and in which order attributes are executed and how they work together. As mentioned above you can set your settings, activators, and attributes in any order you want. They are handled, sorted, and ordered internally and will always follow the right execution order.  
-![](https://i.imgur.com/Cc647zq.png)<br><br>
+![](https://i.imgur.com/x6TOXdh.png)<br><br>
 
 ## Item configuration examples:
 * **Simplest item configuration:**  
