@@ -1,6 +1,6 @@
 **ProInterface** takes a new approach regarding GUIs and allows you to create interactive navigatable GUIs in any size. Not only that, **PI** also provides the ability for users to see each other inside the maps, _even across servers!_
 
-**PI**, when downloaded, provides 4 example maps and 28 custom items to show a few of the many possibilities. It has a lot of different uses; selectors, menus, shops, world maps, fast transportation and so on, which is only achievable if one understands how to configure **PI** correctly. 
+**PI**, when downloaded, provides 4 example maps and 28 custom items to show a few of the many possibilities. It has a lot of different uses; selectors, larger menus, shops, world maps, overviews, fast transportation, a collection of commands, and so on, which is only achievable if one understands how to configure **PI** correctly. 
 
 This wiki page serves to explain how to configure the 2d map arrays that are translated into Inventories and also how to configure the items that the arrays/inventories contain. Items can have many different attributes that work both dependent and independently on each other. This is all explained in the pages below.
 
