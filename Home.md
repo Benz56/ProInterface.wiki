@@ -16,4 +16,4 @@ Furthermore, this Wiki contains a guide on how to setup the different standard p
 * [Commands & Permissions](https://github.com/Benz56/ProInterface/wiki/Commands)
 
 ## How Multiplayer Works:
-* [Multiplayer](https://github.com/Benz56/ProInterface/wiki/Multiplayer)
+* [Multiplayer & MySQL](https://github.com/Benz56/ProInterface/wiki/Multiplayer)
