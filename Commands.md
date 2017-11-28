@@ -9,7 +9,7 @@ All commands can be used as player and through the console.
 | Command | Permission | Description |
 | :---: | :---: | :---: |
 | `/pi help [player]` | `prointerface.cmd.help` | Open the help page containing all commands and their usage. |
-| `/pi open [player]` | `prointerface.cmd.open` | Open your own map or for another player. |
+| `/pi open [player] [map] [coords]` | `prointerface.cmd.open` | Open your own map or for another player.<br><br>You can also open the map at a set position. This also requires:<br>* `prointerface.cmd.set`<br>* `prointerface.cmd.others` |
 | `/pi delete <player>` | `prointerface.cmd.delete` | Delete a players data section in `userdata.yml` or the MySQL database if enabled. |
 | `/pi set <player> <map> <coords>` | `prointerface.cmd.set` | Set/change a players position on the map. Examples are provided in the hover text in-game. _This can be done whether or not the player has the map open. The map will re-render for the player if they have it open._ |
 | `/pi reload` | `prointerface.cmd.reload` | Reload all configuration files. The reload command also re-renders all open maps meaning that the map is updated real-time with your latest changes. You do not have to close and re-open the map for your changes to take effect! This allows for super fast and easy configuration changes. |  
