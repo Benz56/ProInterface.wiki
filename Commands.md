@@ -3,11 +3,11 @@
 ### Commands:
 All commands have hover and click events in-game. (`/pg help`)  
 All commands can be used as player and through the console.  
-`prointerface.cmd` permission is needed to use any of the following commands!  
 `<required>`, `[optional]`  
 
 | Command | Permission | Description |
 | :---: | :---: | :---: |
+|  | `prointerface.cmd` | This is the base permission for all commands. On its own, it only changes the message from `noCommands:` to `noPermission:` if the players has insufficient permissions. _Mainly used to hide the plugin_.<br>One must have this permission in conjunction with the other command permissions. E.g. if the player has `prointerface.cmd.help` but not this permission they won't be able to use the `/pi help` command. |
 | `/pi help [player]` | `prointerface.cmd.help` | Open the help page containing all commands and their usage. |
 | `/pi open [player] [map] [coords]` | `prointerface.cmd.open` | Open your own map or for another player.<br><br>You can also open the map at a set position. This also requires:<br>* `prointerface.cmd.set`<br>* `prointerface.cmd.others` |
 | `/pi delete <player>` | `prointerface.cmd.delete` | Delete a players data section in `userdata.yml` or the MySQL database if enabled. |
