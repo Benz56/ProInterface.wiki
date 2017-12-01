@@ -1,6 +1,6 @@
 The inventory arrays of **ProInterface** are called maps. A map can be any rectangular/square size you want e.g. `50 x 50`, `20 x 80`, `43 x 377`. The only requirement for a map is that every row is the same length. The plugin comes with 4 pre-configured example maps for you to explore and get an idea of how the configuration works. Creating your own maps is really easy. This page explains the different attributes a map can have, how to set them up properly and provide a few useful tips for creating them.  
 
-_Remark: The config must contain a map which path is Maps.Main and contains at least _title_, _spawn_, and _map_._  
+_N.B. The config must contain a map which path is Maps.Main and contains at least _title_, _spawn_, and _map_._  
 <br>
 
 **Important:**  
