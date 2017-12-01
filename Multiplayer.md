@@ -3,4 +3,4 @@
 Your own head will always have priority over other players heads. If you stand in the same spot as another player your head is on-top in your inventory, and their head is on-top in their inventory. If too many players are present you can always toggle them off. (_Only if this option hasn't been removed by the configurator_)<br><br>
 
 ## MySQL. Do I need it?
-MySQL is only required if you want players' position to remain the same across multiple servers e.g. BungeeCord. As of now, players will not be able to see each other across servers. I am working on it but it will require a lot of heavy networking for such a small feature. **If you plan on using MySQL, make sure that all maps, items, buttons, controls are 100% identical!**
+MySQL is only required if you want players' position to remain the same across multiple servers e.g. BungeeCord. As of now, players will not be able to see each other across servers. The performance of using MySQL has been addressed on the [_Performance Page_](https://github.com/Benz56/ProInterface/wiki/Performance). **If you plan on using MySQL, make sure that all maps, items, buttons, controls are 100% identical!**
