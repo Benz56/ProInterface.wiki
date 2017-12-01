@@ -13,7 +13,7 @@ All commands can be used as player and through the console.
 | `/pi delete <player>` | `prointerface.cmd.delete` | Delete a players data section in `userdata.yml` or the MySQL database if enabled. |
 | `/pi set <player> <map> <coords>` | `prointerface.cmd.set` | Set/change a players position on the map. Examples are provided in the hover text in-game. _This can be done whether or not the player has the map open. The map will re-render for the player if they have it open._ |
 | `/pi reload` | `prointerface.cmd.reload` | Reload all configuration files. The reload command also re-renders all open maps meaning that the map is updated real-time with your latest changes. You do not have to close and re-open the map for your changes to take effect! This allows for super fast and easy configuration changes. |  
-<br>  
+
 ## Other Permissions:
 | Permission | Usage|
 | :---: | :---: |
