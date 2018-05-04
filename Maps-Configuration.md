@@ -1,4 +1,7 @@
-The inventory arrays of **ProInterface** are called maps. A map can be any rectangular/square size you want e.g. `50 x 50`, `20 x 80`, `43 x 377`. The only requirement for a map is that every row is the same length. The plugin comes with 4 pre-configured example maps for you to explore and get an idea of how the configuration works. Creating your own maps is really easy. This page explains the different attributes a map can have, how to set them up properly and provide a few useful tips for creating them.  
+The inventory arrays of **ProInterface** are called maps. A map can be any rectangular/square size you want e.g. `50 x 50`, `20 x 80`, `43 x 377`. The only requirement for a map is that every row is the same length. The plugin comes with 4 pre-configured example maps for you to explore and get an idea of how the configuration works. Creating your own maps is really easy. This page explains the different attributes a map can have, how to set them up properly and provide a few useful tips for creating them.
+<br>
+
+To add a new map simply create a new folder in the Maps folder. (NameOfMap.yml)
 
 _N.B. The folder must contain Main.yml contains at least _title_, _spawn_, and _map_._  
 <br>
@@ -12,11 +15,11 @@ _Attributes with a * are required. The rest are optional._
 
 | Attribute| Type | Example | Description |
 | :---: | :---: | :---: | :---: |
-| title:* | String | '&a&lMain Map' | Set the title of the GUI. Supports colorcodes and symbols. |
-| spawn:'*' | int,int<br>x,y | 4,4 | Spawn is only required for Main. Natural numbers only, meaning no decimal and no negative numbers. The spawn attribute is used for the item teleport attribute and the /pg set command. _See the guide below for determining coordinates_  |
-| void: | String | Void | Default is null/none/air. Use any of the items set in Items in the file. Fills the empty area outside the map/array. Not walkable and item attributes are ignored. |
-| showHeads: | boolean | false | This option hides all player heads if set to false (Default is true). Furthermore, setting this to false also ignores the following item attributes: toggle, teleport, commands, and close if walked onto. These attributes are still valid if the item is clicked. |
-| map:* | 2dArray |  | _See the guide below._ |  
+| Title:* | String | '&a&lMain Map' | Set the title of the GUI. Supports colorcodes and symbols. |
+| Spawn:'*' | int,int<br>x,y | 4,4 | Spawn is only required for Main. Natural numbers only, meaning no decimal and no negative numbers. The spawn attribute is used for the item teleport attribute and the /pg set command. _See the guide below for determining coordinates_  |
+| Void: | String | Void | Default is null/none/air. Use any of the items set in Items in the file. Fills the empty area outside the map/array. Not walkable and item attributes are ignored. |
+| ShowHeads: | boolean | false | This option hides all player heads if set to false (Default is true). Furthermore, setting this to false also ignores the following item attributes: toggle, teleport, commands, and close if walked onto. These attributes are still valid if the item is clicked. |
+| Map:* | 2dArray |  | _See the guide below._ |  
 
 <br>
 
