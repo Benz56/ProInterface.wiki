@@ -15,7 +15,7 @@ Of course, for /pi reload inventories are re-rendered globally/for everyone. Thi
 Depending on how many items, maps, buttons etc. you have configured and your servers specifications you might experience that the plugin will take a few seconds to load. This is due to the fact that all configurations are loaded upon start/restart/reload/pi reload/reboot and then saved internally. This has been done to avoid having to read the files at least 54 times whenever you move just one time! Having just 10 players move one time simultaneously would require the plugin to read the files at least 540 times; if they are in update range of each other that number surpasses at least 1000+ times! As a result of saving them during initialization **PI** only has to read each configuration _once_ which increases overall performance, lowers the overall stress on the server, and creates a seamless experience.<br><br>
 
 # MySQL Performance:
-Since **Pro Interface** constantly has to write and read from a data source (positions, settings etc.) MySQL can really lag your server if accessed directly every time. This has been thought of. The only times MySQL accesses the database synchronously is when a player opens their **PI** inventory for the first time after joining/reload. The data is then saved internally and **PI** no longer has to access the database again for that player.  
+Since **Pro Interface** constantly has to write and read from a data source (positions, settings etc.) MySQL can really lag your server if accessed directly every time. This has been thought of.
 
 The data is saved asynchronously (meaning no strain on the server at all) to the database when the player disconnects or saved for all players (who have used **PI**) when the server is stopped/reloaded/restarted.  
 
@@ -32,4 +32,4 @@ Known effects:
 <br>  
 
 
-_If anything is still unclear send me a message on Spigot or on discord: **Benz56#4684**_
+_If anything is still unclear send me a message on Spigot or join the Discord server [here](https://discordapp.com/invite/8YVeFHe)._
