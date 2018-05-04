@@ -1,6 +1,6 @@
-All maps consist of items. Those items are 100% customizable and can have many different attributes. All of which are explained on this page. To create an item you simply add another _unique_ path to the file. (can't be null!) Once you have added a path you add the different settings and attributes you want the item to have.  
+All maps consist of items. Those items are 100% customizable and can have many different attributes. All of which are explained on this page. To create an item you simply add another _unique_ section in the Items section in the maps file. (can't be null!) Once you have added a path you add the different settings and attributes you want the item to have.  
 
-In the map items are not checked by its name, lore, amount, attributes etc. They are merely checked by their position in the map. Therefore, items can be visually 100% identical (in different paths) and still behave differently based on their individual attributes.  
+The map items are not checked by its name, lore, amount, attributes etc. They are merely checked by their position on the map. Therefore, items can be visually 100% identical (in different paths) and still behave differently based on their individual attributes.  
 
 _Remark:_ This section covers **a lot** and can seem overwhelming. Check out some of the pre-configured items while you read this and play around with some of the settings.<br><br>
 
@@ -33,8 +33,8 @@ Below is the list of settings that affect the initialization of the actual attri
 
 | Activator | Type | Default | Description |
 | :---: | :---: | :---: | :---: |
-| type: | String | SOLID | Type determines whether or not the attributes can be activated by moving onto the item or not.<br>SOLID = Can't move onto the position and can't activate attributes.<br>CLEAR = Attributes are activated by moving onto the item. If the player should not be allowed to actually move to the position; see move: in attributes. |
-| click: | Boolean | false | Click determines whether or not the attributes can be activated by clicking on the item. This has to be set to `true` to work. Even items that are not `type: CLEAR` can be clicked with this setting. |  
+| walkable: | Boolean | false | Walkable determines whether or not the attributes can be activated by moving onto the item or not.<br>false = Can't move onto the position and can't activate attributes.<br>true = Attributes are activated by moving onto the item. If the player should not be allowed to actually move to the position; see move: in attributes. |
+| click: | Boolean | false | Click determines whether or not the attributes can be activated by clicking on the item. This has to be set to `true` to work. Even items that are not walkable can be clicked with this setting. |  
 <br>
 
 ## Attributes:  
@@ -110,7 +110,7 @@ When teleporting you can use both coordinates and spawn if set for the map.
   * Examples:
     * `teleport: Main[2][2]`
     * `teleport: Main[Spawn]`<br><br>
-Teleporting ontop of an item containing attributes does NOT activate them. You can safely teleport on top of another teleporter without starting an infinite teleportation loop.<br><br>
+Teleporting ontop of an item containing attributes does NOT activate them. You can safely teleport on top of another teleporter without starting an infinite teleportation loop. The map name is the name of the maps file. E.g Main.yml has the name Main.<br><br>
 
 * **commands:**  
 Commands are another awesome attribute that can be heavily customized. Execute commands as console or player, queue commands or close the window. Commands support %player_name% regardless, though commands also support placeholders from PlacerholderAPI if enabled.
@@ -143,11 +143,11 @@ Below is a visual representation of how and in which order attributes are execut
 * **Simplest item configuration:**  
 ![](https://i.imgur.com/xsxrSZX.png)<br><br>
 * **One time only item:**  
-![](https://i.imgur.com/5FDSN5G.png)  
+![](https://i.imgur.com/29C39o5.png)  
 You can only use this item once. By giving the illegal permission the first time you use the item, you forbid the player from ever using the item again. At least until the permission is removed again.<br><br>
 * **Permission barrier**  
-![](https://i.imgur.com/RwSGU5Z.png)  
+![](https://i.imgur.com/83Vrux5.png)  
 Only players who have the `prointerface.vip` permission can pass this item and access the awesome stuff behind the barrier. _Remember if an item has the click option players can still "reach" into the area._<br><br>
 
 
-_If anything is still unclear send me a message on Spigot or on discord: **Benz56#4684**_
+_If anything is still unclear send me a message on Spigot or join the discord server [here](https://discordapp.com/invite/8YVeFHe)._
